@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clothing Store - Fashion Landing Page</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+
+    <body>
+    <!-- Sidebar -->
+    <nav class="sidebar" id="sidebar">
+        <a href="javascript:void(0)" class="close-btn" onclick="closeSidebar()">&times;</a>
+        <div class="sidebar-header">LOGO</div>
+        <hr>
+        <a href="#">Shirts</a>
+        <a href="#">Dresses</a>
+        <a href="#" style="font-weight: bold; color: #000;">Jeans</a>
+        <hr>
+
+        <a href="#">Skinny</a>
+        <a href="#">Relaxed</a>
+        <a href="#">Bootcut</a>
+        <a href="#">Straight</a>
+        <hr>
+        <a href="#">Jackets</a>
+        <a href="#">Gymwear</a>
+        <a href="#">Blazers</a>
+        <a href="#">Shoes</a>
+        <hr>
+        <a href="#">Contact</a>
+        <a href="#">Newsletter</a>
+        <a href="#">Subscribe</a>
+    </nav>
+
+    <!-- Overlay -->
+    <div class="overlay" id="overlay" onclick="closeSidebar()"></div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Top Bar (Mobile) -->
+        <div class="top-bar">
+            <button class="menu-btn" onclick="openSidebar()">&#9776;</button>
+        </div>
+
+        <!-- Hero Section -->
+         <header class="right">
+            <nav class="header" style="color: black; font-size: medium;">Jeans</nav>
+         </header>
+        <div class="hero">
+            <div class="hero-text">
+                <h1>NEW ARRIVALS</h1>
+                <H3>COLLECTION 2016</H3>
+                <button class="btn">SHOP NOW</button>
+            </div>
+        </div>
+
+        <!-- New Arrivals Section -->
+        <div class="section">
+            <div class="section-header">
+                <h2 style="text-align: left; font-size: 18px; color: #888;">8 Items</h2>
+                
+            </div>
+
+            <!-- Product Grid -->
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <span class="badge">New</span>
+                    <img src="https://www.w3schools.com/w3images/jeans1.jpg" alt="Jeans">
+                    <div class="product-info">
+                        <h4>Ripped Skinny Jeans</h4>
+                        <p class="price">$24.99</p>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <img src="https://www.w3schools.com/w3images/jeans2.jpg" alt="Jeans">
+                    <div class="product-info">
+                        <h4>Mega Ripped Jeans</h4>
+                        <p class="price">$19.99</p>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <span class="badge sale">Sale</span>
+                    <img src="https://www.w3schools.com/w3images/jeans3.jpg" alt="Jeans">
+                    <div class="product-info">
+                        <h4>Washed Skinny Jeans</h4>
+                        <p class="price">$14.99</p>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <img src="https://www.w3schools.com/w3images/jeans1.jpg" alt="Jeans">
+                    <div class="product-info">
+                        <h4>Classic Slim Jeans</h4>
+                        <p class="price">$22.99</p>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card">
+                    <span class="badge">New</span>
+                    <img src="https://www.w3schools.com/w3images/jeans2.jpg" alt="Jeans">
+                    <div class="product-info">
+                        <h4>Relaxed Fit Jeans</h4>
+                        <p class="price">$21.99</p>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card">
+                    <img src="https://www.w3schools.com/w3images/jeans3.jpg" alt="Jeans">
+                    <div class="product-info">
+                        <h4>Bootcut Jeans</h4>
+                        <p class="price">$18.99</p>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="product-card">
+                    <span class="badge sale">Sale</span>
+                    <img src="https://www.w3schools.com/w3images/jeans1.jpg" alt="Jeans">
+                    <div class="product-info">
+                        <h4>Straight Leg Jeans</h4>
+                        <p class="price">$16.99</p>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="product-card">
+                    <img src="https://www.w3schools.com/w3images/jeans2.jpg" alt="Jeans">
+                    <div class="product-info">
+                        <h4>High Waist Jeans</h4>
+                        <p class="price">$23.99</p>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Subscribe Section -->
+        <div class="subscribe-section">
+            <h2>SUBSCRIBE</h2>
+            <p>To get special offers and VIP treatment:</p>
+            <form class="subscribe-form">
+                <input type="email" placeholder="Enter e-mail">
+                <button type="submit" class="btn" style="background-color: #f44336;">Subscribe</button>
+            </form>
+        </div>
+
+        <!-- Contact Section -->
+        <div class="contact-section">
+            <div class="contact-container">
+                <!-- Contact Form -->
+                <div class="contact-box">
+                    <h3>CONTACT</h3>
+                    <p>Questions? Go ahead.</p>
+                    <form>
+                        <input type="text" placeholder="Name">
+                        <input type="email" placeholder="Email">
+                        <textarea placeholder="Message"></textarea>
+                        <button type="submit" class="btn">SEND</button>
+                    </form>
+                </div>
+
+                <!-- About / Help -->
+                <div class="contact-box">
+                    <h3>ABOUT</h3>
+                    <ul>
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">We're hiring</a></li>
+                        <li><a href="#">Support</a></li>
+                        <li><a href="#">Find store</a></li>
+                    </ul>
+                    <h3 style="margin-top: 24px;">HELP</h3>
+                    <ul>
+                        <li><a href="#">Shipment</a></li>
+                        <li><a href="#">Payment</a></li>
+                        <li><a href="#">Gift cards</a></li>
+                        <li><a href="#">Returns</a></li>
+                    </ul>
+                </div>
+
+                <!-- Store Info -->
+                <div class="contact-box">
+                    <h3>STORE</h3>
+                    <p>
+                        <strong>Company Name</strong><br>
+                        Street name 123, City<br>
+                        Country<br><br>
+                        Phone: +00 151515<br>
+                        Email: mail@mail.com
+                    </p>
+                    <p style="margin-top: 24px;">
+                        We accept:
+                    </p>
+                    <div style="font-size: 24px; margin-top: 8px;">
+                        <span title="Amex">&#128179;</span>
+                        <span title="Credit Card">&#128179;</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="store-info">
+                <h3>MY STORE</h3>
+                <p>Powered by <MARK>SANA HANEEF QURESHI</MARK></p>
+            </div>
+            <p class="footer-link">
+                <a href="https://www.w3schools.com/w3css/default.asp" target="_blank" style="color: #888;">
+                    Inspired by W3.CSS Templates
+                </a>
+            </p>
+        </footer>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+        function openSidebar() {
+            document.getElementById('sidebar').classList.add('open');
+            document.getElementById('overlay').style.display = 'block';
+        }
+
+        function closeSidebar() {
+            document.getElementById('sidebar').classList.remove('open');
+            document.getElementById('overlay').style.display = 'none';
+        }
+
+        // Close sidebar when clicking outside on mobile
+        window.addEventListener('resize', function() {
+            if (window.innerWidth > 768) {
+                document.getElementById('sidebar').classList.remove('open');
+                document.getElementById('overlay').style.display = 'none';
+            }
+        });
+    </script>
+</body>
+</html>
